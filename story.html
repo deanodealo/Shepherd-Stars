@@ -40,20 +40,25 @@
     </div>
   </section>
 
-  <section>
-    <div class="wrap split flip">
-      <div>
+  <section class="milestones" aria-labelledby="msTitle">
+    <div class="wrap ms-grid">
+      <div class="ms-copy">
         <span class="eyebrow">Milestones</span>
-        <h2>Twenty-plus years</h2>
-        <ol class="timeline mt-2">
-          <li><b>2002</b>The Good Shepherd home opens its doors.</li>
-          <li><b>2004</b>Registered with the Department of Social Welfare and incorporated as Good Shepherd Child Care. The school, now Oak Tree Academy, is founded.</li>
-          <li><b>2006</b>Shepherd Stars FC is formed from the talent at the orphanage, starting in the third division.</li>
-          <li><b>2015</b>Bishop Kwaku Addei passes away. Apostle Paul Kwaku Addei Jnr takes up his father's work.</li>
-          <li><b>Today</b>65 children at the home, 200 pupils at Oak Tree Academy, Shepherd Stars in Regional Division Two, and a community clinic under construction.</li>
+        <h2 id="msTitle">Twenty-plus years</h2>
+        <ol class="timeline ms-list mt-2">
+          <li data-img="assets/img/culture/cultural-group-1.jpg" data-alt="Children from the Good Shepherd home"><b>2002</b><p>The Good Shepherd home opens its doors.</p></li>
+          <li data-img="assets/img/school/girls-computers.jpg" data-alt="Oak Tree Academy pupils in a computer lesson"><b>2004</b><p>Registered with the Department of Social Welfare and incorporated as Good Shepherd Child Care. The school, now Oak Tree Academy, is founded.</p></li>
+          <li data-img="assets/img/team/first-team-grass.jpg" data-alt="Shepherd Stars FC before a match"><b>2006</b><p>Shepherd Stars FC is formed from the talent at the orphanage, starting in the third division.</p></li>
+          <li data-img="assets/img/people/paul-addei.jpg" data-alt="Apostle Paul Kwaku Addei Jnr" data-pos="center 20%"><b>2015</b><p>Bishop Kwaku Addei passes away. Apostle Paul Kwaku Addei Jnr takes up his father's work.</p></li>
+          <li data-img="assets/img/school/whole-school-cultural-day.jpg" data-alt="Children and staff on cultural day"><b>Today</b><p>65 children at the home, 200 pupils at Oak Tree Academy, Shepherd Stars in Regional Division Two, and a community clinic under construction.</p></li>
         </ol>
       </div>
-      <div class="photo photo-wide reveal"><img src="assets/img/school/staff-group.jpg" alt="Staff of Good Shepherd and Oak Tree Academy" loading="lazy"></div>
+      <div class="ms-photo" aria-hidden="true">
+        <div class="ms-frame">
+          <img src="assets/img/school/whole-school-cultural-day.jpg" alt="" class="ms-img is-shown">
+          <span class="ms-year">Today</span>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -119,5 +124,6 @@
 <footer id="site-footer"></footer>
 <script src="js/data.js"></script>
 <script src="js/site.js"></script>
+<script src="js/timeline.js" defer></script>
 </body>
 </html>

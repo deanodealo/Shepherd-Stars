@@ -337,3 +337,37 @@ section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
 .map { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); aspect-ratio: 4 / 3; background: var(--blue-soft); }
 .map iframe { width: 100%; height: 100%; border: 0; display: block; }
 .person .avatar { overflow: hidden; } .person .avatar img { width: 100%; height: 100%; object-fit: cover; object-position: center 18%; }
+
+/* ==========================================================================
+   Our Story milestones: the line draws itself as you scroll, each year lights
+   up as the line reaches it, and the photo alongside changes to match.
+   Scrolling back up runs it in reverse. Same idea as the dealo "How it works".
+   timeline.js adds .is-live; without it (no JS, reduced motion) all shows.
+   ========================================================================== */
+.ms-grid { display: grid; grid-template-columns: 1fr 1fr; gap: clamp(2rem, 5vw, 4rem); align-items: start; }
+.ms-photo { position: sticky; top: 110px; }
+.ms-frame { position: relative; aspect-ratio: 4 / 5; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); background: var(--blue-soft); }
+.ms-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: 0; transform: scale(1.04); transition: opacity .6s ease, transform 1.2s ease; }
+.ms-img.is-shown { opacity: 1; transform: none; }
+.ms-year { position: absolute; left: 1rem; bottom: 1rem; z-index: 2; background: var(--gold); color: var(--blue-ink); font-family: var(--head); font-weight: 800; font-size: 1.6rem; line-height: 1; padding: .45rem .9rem; border-radius: 999px; }
+.ms-list li p { margin: .2rem 0 0; }
+@media (max-width: 860px) {
+  .ms-grid { grid-template-columns: 1fr; }
+  .ms-photo { display: none; }
+}
+
+.milestones.is-live .ms-list { position: relative; border-left-color: transparent; }
+.milestones.is-live .ms-list::before,
+.milestones.is-live .ms-list::after { content: ""; position: absolute; left: -3px; top: 0; width: 3px; height: 100%; border-radius: 3px; }
+.milestones.is-live .ms-list::before { background: var(--line); }
+.milestones.is-live .ms-list::after { background: var(--gold); transform-origin: 0 0; transform: scaleY(var(--ms-p, 0)); }
+.milestones.is-live .ms-list li::before { background: var(--line); transform: scale(.7); transition: background .35s, transform .45s cubic-bezier(.34,1.56,.64,1); }
+.milestones.is-live .ms-list li b,
+.milestones.is-live .ms-list li p { opacity: .2; transform: translateY(12px); transition: opacity .5s, transform .5s cubic-bezier(.2,.7,.2,1); }
+.milestones.is-live .ms-list li p { transition-delay: .08s; }
+.milestones.is-live .ms-list li.is-on::before { background: var(--blue); transform: scale(1); }
+.milestones.is-live .ms-list li.is-on b,
+.milestones.is-live .ms-list li.is-on p { opacity: 1; transform: none; }
+@media (prefers-reduced-motion: reduce) { .ms-img { transition: none; } }
+.milestones.is-live .ms-list li::before { z-index: 1; }
+.ms-frame { aspect-ratio: auto; height: min(600px, calc(100vh - 150px)); }
