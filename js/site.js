@@ -162,6 +162,13 @@
       <p class="small muted mt-1">Standings provided by <a href="${esc(S.sofascore.leagueUrl || S.sofascore.teamUrl)}" target="_blank" rel="noopener">Sofascore</a>.</p></div>`;
   });
 
+  // ---------- price stats in photo panels ----------
+  document.querySelectorAll("[data-price-of]").forEach((li) => {
+    const it = allItems().find((i) => i.id === li.dataset.priceOf);
+    if (!it) return;
+    li.innerHTML = `<a href="give.html?for=${it.id}"><b>${gbp(it.ghs)}</b>${esc(li.dataset.label || it.title)}</a>`;
+  });
+
   // ---------- other needs ----------
   document.querySelectorAll("[data-other-needs]").forEach((el) => {
     el.innerHTML = S.otherNeeds.map((n) => `<li>${esc(n)}</li>`).join("");

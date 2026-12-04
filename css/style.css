@@ -271,3 +271,64 @@ section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
 /* Footer "Site by Dealo" credit, matching the Northwood site */
 .site-footer .footer-credit { display: flex; align-items: center; gap: 8px; color: rgba(255,255,255,.4); font-size: 13px; }
 .footer-credit img { height: 40px; width: auto; border-radius: 22%; }
+
+/* ==========================================================================
+   Photo panels (same pattern as the Northwood "Events & Partnerships" panels)
+   Used for "Kit the team out" (football) and "Where you could help" (volunteer).
+   ========================================================================== */
+.wu { background: var(--blue-ink); color: var(--white); }
+.wu h2 { color: var(--white); }
+.wu .lead { color: rgba(255,255,255,.78); }
+.wu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 28px; margin-top: 2.4rem; }
+.wu-grid > * { min-width: 0; }
+.wu-panel { --wu: #2f63d6; --wu-deep: #1640a0; --wu-soft: #9db8f2; --wu-ink: #fff;
+  display: flex; flex-direction: column; border-radius: 18px; overflow: hidden;
+  background: linear-gradient(165deg, var(--wu-deep) 0%, #0a1430 100%); border: 1px solid rgba(255,255,255,.08);
+  box-shadow: 0 24px 60px rgba(0,0,0,.35); color: var(--white); }
+.wu-green { --wu: #1d8a4e; --wu-deep: #0f5130; --wu-soft: #86d3a6; background: linear-gradient(165deg, var(--wu-deep) 0%, #08180f 100%); }
+.wu-gold  { --wu: #f5b800; --wu-deep: #7a5a00; --wu-soft: #ffd76a; --wu-ink: #0a1f52; background: linear-gradient(165deg, #6b4f00 0%, #1a1405 100%); }
+.wu-red   { --wu: #ce1126; --wu-deep: #7d0b17; --wu-soft: #f39aa4; background: linear-gradient(165deg, var(--wu-deep) 0%, #1e0508 100%); }
+.wu-media { position: relative; display: block; aspect-ratio: 16 / 9; overflow: hidden; border-bottom: 4px solid var(--wu); }
+.wu-main { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.wu-media:hover .wu-main { transform: scale(1.04); }
+.wu-media::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 45%, rgba(0,0,0,.55) 100%); pointer-events: none; }
+.wu-thumbs { position: absolute; z-index: 1; left: 16px; right: 16px; bottom: 16px; display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+.wu-thumbs--2 { grid-template-columns: repeat(2, 1fr); right: auto; width: 46%; }
+.wu-thumbs img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; border: 2px solid rgba(255,255,255,.9); box-shadow: 0 6px 16px rgba(0,0,0,.4); }
+.wu-body { padding: 30px 32px 32px; display: flex; flex-direction: column; gap: 14px; flex: 1; }
+.wu-kicker { color: var(--wu-soft); font-size: 12px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; margin: 0; font-family: var(--head); }
+.wu-body h3 { color: var(--white); font-family: var(--head); font-weight: 800; font-size: clamp(1.6rem, 2.6vw, 2.1rem); line-height: 1.08; margin: 0; }
+.wu-body > p:not(.wu-kicker) { color: rgba(255,255,255,.82); font-size: 16px; line-height: 1.65; margin: 0; }
+.wu-stats { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); margin: 6px 0 0; border-top: 1px solid rgba(255,255,255,.14); }
+.wu-stats li { padding: 16px 12px 0 0; font-size: 13px; color: rgba(255,255,255,.7); line-height: 1.35; }
+.wu-stats li + li { padding-left: 14px; border-left: 1px solid rgba(255,255,255,.14); }
+.wu-stats b { display: block; font-family: var(--head); font-weight: 800; font-size: clamp(1.5rem, 2.4vw, 2rem); color: var(--white); line-height: 1; margin-bottom: 6px; }
+.wu-stats a { color: inherit; text-decoration: none; display: block; }
+.wu-stats a:hover b { color: var(--wu-soft); }
+.wu-stats--2 { grid-template-columns: repeat(2, 1fr); }
+.wu-chips { list-style: none; padding: 0; display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 0; }
+.wu-chips li { border: 1.5px solid rgba(255,255,255,.22); border-radius: 999px; padding: 6px 12px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.88); }
+.wu-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: auto; padding-top: 10px; }
+.wu-btn { display: inline-flex; align-items: center; justify-content: center; background: var(--wu); color: var(--wu-ink) !important; border: 0; cursor: pointer; text-decoration: none;
+  font-family: var(--head); font-weight: 800; font-size: 15px; letter-spacing: .3px; padding: 14px 24px; border-radius: 999px; transition: background .2s, color .2s, transform .2s; }
+.wu-btn:hover { background: var(--white); color: var(--blue-ink) !important; transform: translateY(-2px); }
+.wu-link { color: var(--wu-soft); font-weight: 700; font-size: 15px; text-decoration: underline; text-underline-offset: 3px; }
+.wu-link:hover { color: var(--white); }
+.wu-strip { display: flex; align-items: center; justify-content: space-between; gap: 24px 40px; margin-top: 28px; padding: 26px 32px; border-radius: 14px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.12); }
+.wu-strip .wu-kicker { color: rgba(255,255,255,.65); margin-bottom: 6px; }
+.wu-strip p { color: rgba(255,255,255,.85); font-size: 15px; line-height: 1.6; max-width: 720px; margin: 0; }
+.wu-strip a:not(.wu-btn) { color: var(--white); font-weight: 700; }
+.wu-btn--light { --wu: #fff; --wu-ink: #0a1f52; flex: none; }
+.wu-btn--light:hover { background: var(--gold); }
+@media (max-width: 640px) {
+  .wu-body { padding: 24px 20px 26px; }
+  .wu-thumbs { left: 10px; right: 10px; bottom: 10px; gap: 6px; }
+  .wu-thumbs--2 { width: 56%; }
+  .wu-stats li { padding-right: 6px; } .wu-stats li + li { padding-left: 8px; }
+  .wu-strip { flex-direction: column; align-items: flex-start; padding: 22px 20px; }
+  .wu-actions .wu-btn, .wu-strip .wu-btn { width: 100%; }
+}
+.wu-grid--3 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr)); gap: 22px; }
+.wu-grid--3 .wu-body { padding: 26px 24px 28px; }
+.wu-grid--3 .wu-thumbs { left: 12px; right: 12px; bottom: 12px; gap: 6px; }
+.wu-grid--3 .wu-stats b { font-size: 1.55rem; white-space: nowrap; }
