@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Children & Oak Tree Academy | Good Shepherd Child Care</title>
+<meta name="description" content="65 children live at the Good Shepherd home and 200 pupils learn at Oak Tree Academy. Fund school fees, books, food and the running costs of the home.">
+<link rel="icon" href="assets/logos/shepherd-stars-mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/logos/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="children">
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
+
+<main id="main">
+  <section class="hero page-hero" style="padding:0">
+    <img src="assets/img/culture/cultural-group-1.jpg" alt="Children from the home dressed for cultural day" style="object-position:center 30%">
+    <div class="wrap">
+      <span class="eyebrow" style="color:var(--gold)">Good Shepherd Child Care</span>
+      <h1>The children & Oak Tree Academy</h1>
+      <p>A safe home, food on the table and a good education. That's what your support provides.</p>
+      <div class="actions"><a class="btn btn-gold" href="#wishlist">Support the children</a></div>
+    </div>
+  </section>
+  <div class="stripe"></div>
+
+  <section class="section-white">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">The home</span>
+        <h2>65 children, one family</h2>
+        <p>Good Shepherd Child Care has been home to orphaned and vulnerable children since 2002. Today <strong>65 children</strong> live there, cared for by the Director, a coordinator who works closely with the Department of Social Welfare, and a team of staff.</p>
+        <p>Running the home means feeding everyone every day, keeping the lights on, cooking on gas and looking after the buildings. Food alone costs around <strong data-food></strong> a month.</p>
+      </div>
+      <div class="photo photo-wide reveal"><img src="assets/img/orphanage/girls-group.jpg" alt="A group of children from the home" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split flip">
+      <div>
+        <span class="eyebrow">The school</span>
+        <h2>Oak Tree Academy</h2>
+        <p><em>The future begins here.</em> Oak Tree Academy teaches <strong>200 pupils</strong> from nursery and kindergarten through primary to junior high, with <strong>16 teachers</strong> across <strong>12 classrooms</strong>.</p>
+        <p>The school serves the children of the home and families from the local community. Sponsoring a child's school fees or books means an orphaned child gets the same education as everyone else.</p>
+        <ul class="list-check">
+          <li>Nursery and kindergarten</li>
+          <li>Primary school</li>
+          <li>Junior high school (JHS)</li>
+          <li>Computer lessons, sport and cultural days</li>
+        </ul>
+      </div>
+      <div class="photo photo-wide reveal"><img src="assets/img/school/girls-computers.jpg" alt="Oak Tree Academy pupils in a computer lesson" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section id="wishlist" class="section-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Children's wishlist</span>
+        <h2>Feed, teach and care</h2>
+        <p class="lead">Choose something specific, or give to wherever it's needed most.</p>
+      </div>
+      <div class="grid grid-4" data-wishlist="children"></div>
+      <p class="small muted mt-1" data-rate-note></p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Bigger projects</span>
+        <h2>Other needs</h2>
+        <p>Beyond the everyday, the home has a list of larger projects. If you, your church, school or company could help with one of these, please get in touch.</p>
+        <ul class="list-check" data-other-needs></ul>
+        <a class="btn btn-blue" data-wa="Hello, I'd like to talk about helping with one of the bigger projects at Good Shepherd." href="#">Talk to us on WhatsApp</a>
+      </div>
+      <div class="gallery" style="columns:2 180px">
+        <img src="assets/img/school/career-day-doctors.jpg" alt="Pupils dressed as doctors on career day" loading="lazy">
+        <img src="assets/img/school/career-day-nurses.jpg" alt="Pupils dressed as nurses on career day" loading="lazy">
+        <img src="assets/img/school/girls-uniform-bus.jpg" alt="Oak Tree Academy pupils in uniform" loading="lazy">
+        <img src="assets/img/culture/kente-pair.jpg" alt="Two children in kente cloth" loading="lazy">
+      </div>
+    </div>
+  </section>
+
+  <section class="section-white">
+    <div class="wrap">
+      <div class="cta-band">
+        <div><h2>Could you teach?</h2><p>Volunteer teaching assistants are welcome at Oak Tree Academy all year round.</p></div>
+        <div class="actions"><a class="btn btn-gold" href="volunteer.html">Volunteer at the school</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script>
+  document.querySelectorAll("[data-food]").forEach(function (el) {
+    var f = window.SITE.wishlist.children.find(function (i) { return i.id === "FOOD"; });
+    el.textContent = SS.gbp(f.ghs) + " (" + SS.ghs(f.ghs) + ")";
+  });
+</script>
+</body>
+</html>

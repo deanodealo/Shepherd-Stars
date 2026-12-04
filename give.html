@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ways to Give | Shepherd Stars FC & Good Shepherd Child Care</title>
+<meta name="description" content="Donate to Good Shepherd Child Care and Shepherd Stars FC by bank transfer or MTN Mobile Money, or fund equipment bought locally in Ghana.">
+<link rel="icon" href="assets/logos/shepherd-stars-mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/logos/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="give">
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
+
+<main id="main">
+  <section style="padding-bottom:2rem">
+    <div class="wrap">
+      <span class="eyebrow">Donate</span>
+      <h1>Ways to give</h1>
+      <p class="lead">Thank you for helping. Choose the way that works best for you. Use a payment reference so the team in Ghana knows what your gift is for, then send us a quick message so we can confirm it's arrived.</p>
+
+      <div class="note blue giving-for mt-2" data-giving-for>
+        <strong>You're giving towards: <span data-for-title></span></strong><br>
+        Suggested amount: <span data-for-amount></span>. Please use the reference <span class="ref" data-for-ref></span> with your payment.
+      </div>
+    </div>
+  </section>
+
+  <section class="section-white" style="padding-top:3rem">
+    <div class="wrap">
+      <div class="grid grid-2">
+        <div class="pay">
+          <h3><span aria-hidden="true">🏦</span> Bank transfer</h3>
+          <p class="muted small">Best for larger gifts and for donors outside Ghana.</p>
+          <dl>
+            <dt>Account name</dt><dd><span id="b-name" data-bank-name></span><button class="copy" data-copy="#b-name">Copy</button></dd>
+            <dt>Account number</dt><dd><span id="b-num" data-bank-number></span><button class="copy" data-copy="#b-num">Copy</button></dd>
+            <dt>Bank</dt><dd data-bank-bank></dd>
+            <dt>Branch</dt><dd data-bank-branch></dd>
+            <dt>SWIFT / BIC</dt><dd data-bank-swift></dd>
+            <dt>Reference</dt><dd><span class="ref" data-ref></span></dd>
+          </dl>
+          <p class="small muted mb-0">Sending from the UK? International transfers usually go through your bank or a money transfer service. Check the fees and exchange rate before you send.</p>
+        </div>
+
+        <div class="pay">
+          <h3><span aria-hidden="true">📱</span> MTN Mobile Money</h3>
+          <p class="muted small">The quickest way for money to reach the home. Many UK money transfer apps can pay straight into a Ghanaian Mobile Money wallet.</p>
+          <dl>
+            <dt>Network</dt><dd data-momo-network></dd>
+            <dt>Number</dt><dd><span id="m-num" data-momo-number></span><button class="copy" data-copy="#m-num">Copy</button></dd>
+            <dt>Name</dt><dd data-momo-name></dd>
+            <dt>Reference</dt><dd><span class="ref" data-ref></span></dd>
+          </dl>
+          <p class="small muted mb-0">The Mobile Money account is held by the Director, Apostle Paul Kwaku Addei Jnr, on behalf of Good Shepherd Child Care.</p>
+        </div>
+      </div>
+
+      <div class="cta-band mt-2">
+        <div><h2>Sent a gift? Let us know</h2><p>Message us on WhatsApp with your reference and we'll confirm when it arrives. We share photos of what gifts pay for, too.</p></div>
+        <div class="actions"><a class="btn btn-gold" data-wa-confirm href="#">Tell us on WhatsApp</a><a class="btn btn-ghost" data-mailto href="#">Email us</a></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="buy">
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Give equipment</span>
+        <h2>We'll buy it locally for you</h2>
+        <p>Rather send items than money? Footballs, kit, boots, books and uniforms can be bought from shops in Ghana and delivered straight to the club or the home. It avoids shipping costs, supports local businesses, and you'll get a photo of the items arriving.</p>
+        <p>Get in touch and tell us what you'd like to give, and we'll arrange it with you.</p>
+        <a class="btn btn-blue" data-wa="Hello, I'd like to give equipment to Shepherd Stars / the children. Can you tell me how?" href="#">Arrange an equipment gift</a>
+      </div>
+      <div class="photo photo-tall reveal"><img src="assets/img/football/boy-ball-yellow.jpg" alt="A young player holding a new football" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section class="section-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">References</span>
+        <h2>Payment reference guide</h2>
+        <p class="lead">Use one of these so your gift goes where you intend. If you don't mind, use <span class="ref">GENERAL</span> and it will go wherever it's needed most.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card"><h3>General</h3><p><span class="ref">GENERAL</span> wherever it's needed most</p></div>
+        <div class="card"><h3>Shepherd Stars FC</h3><p><span class="ref">TEAM</span> or a wishlist code, e.g. <span class="ref">KIT</span> <span class="ref">BOOTS</span></p></div>
+        <div class="card"><h3>The children</h3><p><span class="ref">CHILDREN</span> or e.g. <span class="ref">FOOD</span> <span class="ref">FEES-PRI</span></p></div>
+        <div class="card"><h3>The clinic</h3><p><span class="ref">CLINIC</span> goes to the current building stage</p></div>
+      </div>
+      <p class="small muted mt-2" data-trust></p>
+    </div>
+  </section>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

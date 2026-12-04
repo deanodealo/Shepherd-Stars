@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-label="Shepherd Stars FC">
+<circle cx="100" cy="100" r="96" fill="#1640A0"/>
+<circle cx="100" cy="100" r="88" fill="none" stroke="#F5B800" stroke-width="3"/>
+<path d="M70.00,41.00 L72.72,48.26 L80.46,48.60 L74.39,53.43 L76.47,60.90 L70.00,56.62 L63.53,60.90 L65.61,53.43 L59.54,48.60 L67.28,48.26Z" fill="#F5B800"/>
+<path d="M100.00,30.00 L103.46,39.24 L113.31,39.67 L105.59,45.82 L108.23,55.33 L100.00,49.88 L91.77,55.33 L94.41,45.82 L86.69,39.67 L96.54,39.24Z" fill="#F5B800"/>
+<path d="M130.00,41.00 L132.72,48.26 L140.46,48.60 L134.39,53.43 L136.47,60.90 L130.00,56.62 L123.53,60.90 L125.61,53.43 L119.54,48.60 L127.28,48.26Z" fill="#F5B800"/>
+<defs><clipPath id="mk-ball"><circle cx="100" cy="118" r="50"/></clipPath></defs>
+<circle cx="100" cy="118" r="50" fill="#FFFFFF"/>
+<g clip-path="url(#mk-ball)">
+<path d="M110.49,54.56 L116.98,74.52 L100.00,86.85 L83.02,74.52 L89.51,54.56Z" fill="#1640A0"/>
+<line x1="100.00" y1="101.00" x2="100.00" y2="86.85" stroke="#1640A0" stroke-width="2.25" stroke-linecap="round"/>
+<path d="M163.58,108.37 L146.60,120.71 L129.63,108.37 L136.11,88.42 L157.09,88.42Z" fill="#1640A0"/>
+<line x1="116.17" y1="112.75" x2="129.63" y2="108.37" stroke="#1640A0" stroke-width="2.25" stroke-linecap="round"/>
+<path d="M128.80,175.49 L111.83,163.16 L118.31,143.20 L139.29,143.20 L145.78,163.16Z" fill="#1640A0"/>
+<line x1="109.99" y1="131.75" x2="118.31" y2="143.20" stroke="#1640A0" stroke-width="2.25" stroke-linecap="round"/>
+<path d="M54.22,163.16 L60.71,143.20 L81.69,143.20 L88.17,163.16 L71.20,175.49Z" fill="#1640A0"/>
+<line x1="90.01" y1="131.75" x2="81.69" y2="143.20" stroke="#1640A0" stroke-width="2.25" stroke-linecap="round"/>
+<path d="M42.91,88.42 L63.89,88.42 L70.37,108.37 L53.40,120.71 L36.42,108.37Z" fill="#1640A0"/>
+<line x1="83.83" y1="112.75" x2="70.37" y2="108.37" stroke="#1640A0" stroke-width="2.25" stroke-linecap="round"/>
+<path d="M100.00,101.00 L116.17,112.75 L109.99,131.75 L90.01,131.75 L83.83,112.75Z" fill="#1640A0"/>
+</g>
+<circle cx="100" cy="118" r="48.50" fill="none" stroke="#1640A0" stroke-width="3.00"/>
+</svg>

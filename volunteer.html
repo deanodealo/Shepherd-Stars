@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volunteer in Ghana | Shepherd Stars FC & Good Shepherd Child Care</title>
+<meta name="description" content="Volunteer as a teaching assistant, football coach or nurse with Good Shepherd Child Care and Shepherd Stars FC in Ghana. Food, accommodation and airport pick-up arranged.">
+<link rel="icon" href="assets/logos/shepherd-stars-mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/logos/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="volunteer">
+<a class="skip" href="#main">Skip to content</a>
+<header id="site-header"></header>
+
+<main id="main">
+  <section class="hero page-hero" style="padding:0">
+    <img src="assets/img/culture/kente-pair.jpg" alt="Two children in kente cloth in front of the school" style="object-position:center 25%">
+    <div class="wrap">
+      <span class="eyebrow" style="color:var(--gold)">Volunteer</span>
+      <h1>Come and help in Ghana</h1>
+      <p>Share your skills with the children, the school and the team. Volunteers are welcome all year round.</p>
+      <div class="actions"><a class="btn btn-gold" href="#apply">Get in touch</a></div>
+    </div>
+  </section>
+  <div class="stripe"></div>
+
+  <section class="section-white">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Roles</span>
+        <h2>Where you could help</h2>
+      </div>
+      <div class="grid grid-3">
+        <div class="card"><div class="icon-tile">📚</div><h3>Teaching assistant</h3><p>Support teachers and pupils in the classrooms at Oak Tree Academy, from nursery to junior high.</p></div>
+        <div class="card"><div class="icon-tile">⚽</div><h3>Football coach</h3><p>Train with Shepherd Stars FC and share your coaching with the squad of 25 young players.</p></div>
+        <div class="card"><div class="icon-tile">🩺</div><h3>Nurse</h3><p>Help care for the children at the home and at the Blessed Hands clinic, which treats the children free of charge.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap split">
+      <div>
+        <span class="eyebrow">Practical details</span>
+        <h2>What's arranged for you</h2>
+        <ul class="list-check">
+          <li><strong>Airport pick-up.</strong> Our volunteer programme coordinator collects every volunteer from the airport in Accra and brings you to the home.</li>
+          <li><strong>Food and accommodation</strong> at the home, for <strong data-vol-cost></strong> a week.</li>
+          <li><strong>Any time of year.</strong> Volunteers can come all year round.</li>
+        </ul>
+        <div class="note mt-2">
+          <strong>Keeping children safe.</strong> Every volunteer works with children, so we ask for a criminal record check from your home country (in the UK, a DBS check) and two references before you travel.
+        </div>
+      </div>
+      <div class="photo photo-tall reveal"><img src="assets/img/school/career-day-footballer-surgeon.jpg" alt="Two pupils dressed up for career day as a footballer and a surgeon" loading="lazy"></div>
+    </div>
+  </section>
+
+  <section id="apply" class="section-white">
+    <div class="wrap">
+      <div class="cta-band">
+        <div><h2>Interested?</h2><p>Message us with the role you're interested in, roughly when you'd like to come and for how long, and a little about yourself.</p></div>
+        <div class="actions">
+          <a class="btn btn-gold" data-wa="Hello, I'm interested in volunteering at Good Shepherd / Shepherd Stars. Role: ... Dates: ... About me: ..." href="#">WhatsApp us</a>
+          <a class="btn btn-ghost" data-mailto href="#">Email us</a>
+        </div>
+      </div>
+      <p class="small muted mt-1" data-rate-note></p>
+    </div>
+  </section>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/site.js"></script>
+<script>
+  document.querySelectorAll("[data-vol-cost]").forEach(function (el) { el.textContent = SS.gbp(1000) + " (" + SS.ghs(1000) + ")"; });
+</script>
+</body>
+</html>
