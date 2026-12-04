@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="assets/logos/apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&family=Barlow+Condensed:wght@600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/style.css">
 </head>
 <body data-page="home">
@@ -20,10 +20,10 @@
 <header id="site-header"></header>
 
 <main id="main">
-  <section class="hero hero-wall" style="padding:0">
+  <section class="hero" style="padding:0">
     <img src="assets/img/team/first-team-astro.jpg" alt="The Shepherd Stars FC first team lined up in their yellow and blue kit">
     <div class="wrap">
-      <p class="hero-place">Odupong Ofaakor, Central Region, Ghana</p>
+      <span class="eyebrow" style="color:var(--gold)">Odupong Ofaakor · Central Region · Ghana</span>
       <h1>One home. One school. One team.</h1>
       <p>Shepherd Stars FC was born at the Good Shepherd orphanage, where 65 children live and 200 pupils learn at Oak Tree Academy. Your support keeps them fed, in school and on the pitch.</p>
       <div class="actions">
@@ -36,12 +36,13 @@
 
   <section class="section-white">
     <div class="wrap">
-      <div class="section-head">
-        <h2>Choose where your gift goes</h2>
-        <p class="lead">Give to wherever it's needed most, or pick one of these. Every gift carries a reference, so the team in Ghana knows what it's for.</p>
+      <div class="section-head center">
+        <span class="eyebrow">Choose where your gift goes</span>
+        <h2>Three ways to make a difference</h2>
+        <p class="lead">Give to whatever is needed most, or pick a cause. Every gift has a reference, so the team in Ghana knows exactly what it's for.</p>
       </div>
       <div class="grid grid-3">
-        <a class="cause" href="football.html">
+        <a class="cause reveal" href="football.html">
           <img src="assets/img/team/first-team-grass.jpg" alt="Shepherd Stars FC players before a match" loading="lazy">
           <div class="body">
             <span class="tag">THE TEAM</span>
@@ -50,7 +51,7 @@
             <span class="btn btn-gold btn-sm">Support the team</span>
           </div>
         </a>
-        <a class="cause" href="children.html">
+        <a class="cause reveal" href="children.html">
           <img src="assets/img/school/girls-computers.jpg" alt="Oak Tree Academy pupils working at a computer" loading="lazy">
           <div class="body">
             <span class="tag">THE CHILDREN</span>
@@ -59,7 +60,7 @@
             <span class="btn btn-gold btn-sm">Support the children</span>
           </div>
         </a>
-        <a class="cause" href="clinic.html">
+        <a class="cause reveal" href="clinic.html">
           <img src="assets/img/clinic/clinic-interior-1.jpg" alt="Inside the unfinished clinic building, waiting for its roof" loading="lazy">
           <div class="body">
             <span class="tag">APPEAL</span>
@@ -74,14 +75,24 @@
 
   <section class="section-blue">
     <div class="wrap">
-      <p class="statement">Since 2002, Good Shepherd has grown into a home for <b>65 children</b>, a school of <b>200 pupils</b> and a football club of <b>25 young players</b>.</p>
+      <div class="section-head center">
+        <span class="eyebrow">Since 2002</span>
+        <h2>Two decades of care</h2>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>65</b><span>children living at the home</span></div>
+        <div class="stat"><b>200</b><span>pupils at Oak Tree Academy</span></div>
+        <div class="stat"><b>16</b><span>teachers across 12 classrooms</span></div>
+        <div class="stat"><b>25</b><span>players in the Shepherd Stars squad</span></div>
+      </div>
     </div>
   </section>
 
   <section>
     <div class="wrap split">
-      <div class="photo photo-wide"><img src="assets/img/culture/flag-group.jpg" alt="Children and staff holding the Ghana flag on cultural day" loading="lazy"></div>
+      <div class="photo photo-wide reveal"><img src="assets/img/culture/flag-group.jpg" alt="Children and staff holding the Ghana flag on cultural day" loading="lazy"></div>
       <div>
+        <span class="eyebrow">Our story</span>
         <h2>It started with one man's open door</h2>
         <p>Bishop Kwaku Addei saw orphaned and vulnerable children in his church community with nowhere to turn. He fostered many himself, and in 2002 opened the Good Shepherd home.</p>
         <p>The talent he saw in the children led to Shepherd Stars FC in 2006. Today his son, Apostle Paul Kwaku Addei Jnr, carries the work on.</p>
@@ -93,10 +104,11 @@
   <section class="section-white">
     <div class="wrap">
       <div class="section-head">
-        <h2>Things you can pay for today</h2>
-        <p class="lead">Each of these is a real cost the club or the home has to find. Tap one to give it.</p>
+        <span class="eyebrow">Give something specific</span>
+        <h2>Popular gifts</h2>
+        <p class="lead">Small amounts go a long way. Here are a few things you can fund today.</p>
       </div>
-      <div id="popular" data-style="tiles"></div>
+      <div class="tiles" id="popular" data-style="tiles"></div>
       <p class="small muted mt-1" data-rate-note></p>
     </div>
   </section>
