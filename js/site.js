@@ -90,7 +90,7 @@
         </div>
         <div class="foot-legal">
           <span>Good Shepherd Child Care is a company limited by guarantee in Ghana (${S.registration.company}) and a licensed non-profit organisation with the Department of Social Welfare (Licence ${S.registration.dswLicence}).</span>
-          <span>Website kindly built by dealo</span>
+          <a href="https://deanodealo.github.io/dealo/" class="footer-credit" target="_blank" rel="noopener">Site by <img src="assets/logos/dealo.png" alt="Dealo" loading="lazy" decoding="async"></a>
         </div>
       </div>`;
   }

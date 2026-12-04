@@ -267,3 +267,7 @@ section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
 .tile:hover .pic img { transform: scale(1.03); }
 .tile .pic { overflow: hidden; }
 .tile .pic img { transition: transform .4s; }
+
+/* Footer "Site by Dealo" credit, matching the Northwood site */
+.site-footer .footer-credit { display: flex; align-items: center; gap: 8px; color: rgba(255,255,255,.4); font-size: 13px; }
+.footer-credit img { height: 40px; width: auto; border-radius: 22%; }
