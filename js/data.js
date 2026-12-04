@@ -22,8 +22,11 @@ window.SITE = {
   // embed code into `widgetUrl` (and adjust `widgetHeight` if it's cut off).
   sofascore: {
     teamUrl: "https://www.sofascore.com/football/team/shepherd-stars/502454",
-    widgetUrl: "",
-    widgetHeight: 760
+    widgetUrl: "https://widgets.sofascore.com/en/embed/tournament/125241/season/84671/standings/CRFA%20Division%20Two%20-%20Zone%205%2025%2F26?widgetTitle=CRFA%20Division%20Two%20-%20Zone%205%2025%2F26&showCompetitionLogo=true",
+    widgetHeight: 1003,
+    leagueUrl: "https://www.sofascore.com/football/tournament/ghana/crfa-division-two-zone-5/21782#id:84671",
+    // Shown above the table. Change when Sofascore adds the new season.
+    widgetNote: "Final table for the 2025/26 season. The 2026/27 table will appear here once Sofascore adds it."
   },
 
   registration: {

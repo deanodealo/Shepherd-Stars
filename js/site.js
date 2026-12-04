@@ -147,9 +147,11 @@
   document.querySelectorAll("[data-sofascore-widget]").forEach((el) => {
     const url = S.sofascore.widgetUrl;
     if (!url) { el.hidden = true; return; }
-    el.innerHTML = `<iframe src="${esc(url)}" title="Shepherd Stars league table on Sofascore" loading="lazy"
-      style="width:100%;height:${Number(S.sofascore.widgetHeight) || 760}px;border:0;border-radius:12px;background:#fff"></iframe>
-      <p class="small muted mt-1">Live data from <a href="${esc(S.sofascore.teamUrl)}" target="_blank" rel="noopener">Sofascore</a>.</p>`;
+    el.innerHTML = `<div style="max-width:768px;margin-inline:auto">
+      ${S.sofascore.widgetNote ? `<p class="note blue small">${esc(S.sofascore.widgetNote)}</p>` : ""}
+      <iframe src="${esc(url)}" title="League standings" loading="lazy" scrolling="no"
+        style="width:100%;height:${Number(S.sofascore.widgetHeight) || 760}px;border:0;border-radius:12px;background:#fff"></iframe>
+      <p class="small muted mt-1">Standings provided by <a href="${esc(S.sofascore.leagueUrl || S.sofascore.teamUrl)}" target="_blank" rel="noopener">Sofascore</a>.</p></div>`;
   });
 
   // ---------- other needs ----------
