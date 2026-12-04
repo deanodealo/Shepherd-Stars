@@ -140,6 +140,18 @@
     }).join("");
   });
 
+  // ---------- Sofascore fixtures / table ----------
+  document.querySelectorAll("a[data-sofascore]").forEach((a) => {
+    a.href = S.sofascore.teamUrl; a.target = "_blank"; a.rel = "noopener";
+  });
+  document.querySelectorAll("[data-sofascore-widget]").forEach((el) => {
+    const url = S.sofascore.widgetUrl;
+    if (!url) { el.hidden = true; return; }
+    el.innerHTML = `<iframe src="${esc(url)}" title="Shepherd Stars league table on Sofascore" loading="lazy"
+      style="width:100%;height:${Number(S.sofascore.widgetHeight) || 760}px;border:0;border-radius:12px;background:#fff"></iframe>
+      <p class="small muted mt-1">Live data from <a href="${esc(S.sofascore.teamUrl)}" target="_blank" rel="noopener">Sofascore</a>.</p>`;
+  });
+
   // ---------- other needs ----------
   document.querySelectorAll("[data-other-needs]").forEach((el) => {
     el.innerHTML = S.otherNeeds.map((n) => `<li>${esc(n)}</li>`).join("");

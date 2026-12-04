@@ -17,6 +17,15 @@ window.SITE = {
     location: "Odupong Ofaakor, Bɔhyɛ Asaaseso, Awutu Senya East, Central Region, Ghana"
   },
 
+  // Fixtures, results and league table come from Sofascore.
+  // To show the league table on the site, paste the iframe `src` from Sofascore's
+  // embed code into `widgetUrl` (and adjust `widgetHeight` if it's cut off).
+  sofascore: {
+    teamUrl: "https://www.sofascore.com/football/team/shepherd-stars/502454",
+    widgetUrl: "",
+    widgetHeight: 760
+  },
+
   registration: {
     company: "CG034612016",
     dswLicence: "DSW/7349",
