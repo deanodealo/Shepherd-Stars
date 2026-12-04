@@ -336,3 +336,4 @@ section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
 /* Home: location map */
 .map { border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); aspect-ratio: 4 / 3; background: var(--blue-soft); }
 .map iframe { width: 100%; height: 100%; border: 0; display: block; }
+.person .avatar { overflow: hidden; } .person .avatar img { width: 100%; height: 100%; object-fit: cover; object-position: center 18%; }
