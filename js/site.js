@@ -103,14 +103,24 @@
   // ---------- wishlists ----------
   document.querySelectorAll("[data-wishlist]").forEach((el) => {
     const list = S.wishlist[el.dataset.wishlist] || [];
+    if (el.dataset.style === "tiles") {
+      el.className = "tiles";
+      el.innerHTML = list.map((it) => `
+        <a class="tile" href="give.html?for=${it.id}">
+          <div class="pic"><img src="${esc(it.img)}" alt="" loading="lazy"><span class="price">${gbp(it.ghs)}</span></div>
+          <h3>${esc(it.title)}</h3>
+          <p>${esc(it.text)}</p>
+        </a>`).join("");
+      return;
+    }
+    el.className = "board";
+    el.setAttribute("role", "list");
     el.innerHTML = list.map((it) => `
-      <article class="wish reveal">
-        <div class="icon" aria-hidden="true">${it.icon}</div>
-        <h3>${esc(it.title)}</h3>
-        <p>${esc(it.text)}</p>
-        <div class="price"><span class="gbp">${gbp(it.ghs)}</span><span class="ghs">${ghs(it.ghs)}</span></div>
-        <a class="btn btn-blue btn-sm" href="give.html?for=${it.id}">Give this</a>
-      </article>`).join("");
+      <li>
+        <div class="amt">${gbp(it.ghs)}<small>${ghs(it.ghs)}</small></div>
+        <div><h3>${esc(it.title)}</h3><p>${esc(it.text)}</p></div>
+        <a class="btn btn-blue btn-sm" href="give.html?for=${it.id}" aria-label="Give ${esc(it.title)}">Give</a>
+      </li>`).join("");
   });
 
   // ---------- clinic appeal ----------

@@ -53,19 +53,19 @@ window.SITE = {
   // Prices are in Ghana cedis (GH₵), as supplied by the club and orphanage.
   wishlist: {
     team: [
-      { id: "KIT", icon: "👕", title: "A full team kit", text: "25 shirts with the club crest, names and numbers. Kits the whole squad out for the season.", ghs: 2500 },
-      { id: "BOOTS", icon: "👟", title: "A pair of boots", text: "Proper boots for one player. Many train in worn-out or borrowed pairs.", ghs: 500 },
+      { id: "KIT", icon: "👕", img: "assets/img/team/first-team-grass.jpg", title: "A full team kit", text: "25 shirts with the club crest, names and numbers. Kits the whole squad out for the season.", ghs: 2500 },
+      { id: "BOOTS", icon: "👟", img: "assets/img/team/players-pair.jpg", title: "A pair of boots", text: "Proper boots for one player. Many train in worn-out or borrowed pairs.", ghs: 500 },
       { id: "BALL", icon: "⚽", title: "A match ball", text: "Good-quality footballs for training and matches.", ghs: 250 },
       { id: "AWAY", icon: "🚌", title: "An away match", text: "Covers travel and costs for one away fixture in the Division Two league.", ghs: 700 },
       { id: "FEE", icon: "📋", title: "The season's affiliation fee", text: "The annual fee that keeps Shepherd Stars registered to play in the regional league.", ghs: 1000 }
     ],
     children: [
       { id: "FEES-KG", icon: "🎒", title: "A term at nursery or KG", text: "One term's school fees for a young child at Oak Tree Academy.", ghs: 400 },
-      { id: "FEES-PRI", icon: "✏️", title: "A term at primary school", text: "One term's school fees for a primary pupil.", ghs: 500 },
+      { id: "FEES-PRI", icon: "✏️", img: "assets/img/school/girls-uniform-bus.jpg", title: "A term at primary school", text: "One term's school fees for a primary pupil.", ghs: 500 },
       { id: "FEES-JHS", icon: "📐", title: "A term at junior high", text: "One term's school fees for a JHS pupil.", ghs: 700 },
       { id: "BOOKS-PRI", icon: "📚", title: "Books for a primary pupil", text: "A full set of books for one primary school child.", ghs: 800 },
       { id: "BOOKS-JHS", icon: "📖", title: "Books for a JHS pupil", text: "A full set of books for one junior high pupil.", ghs: 1300 },
-      { id: "FOOD", icon: "🍲", title: "A month of food", text: "Feeds all 65 children at the orphanage for a month.", ghs: 5000 },
+      { id: "FOOD", icon: "🍲", img: "assets/img/orphanage/whole-group-visit.jpg", title: "A month of food", text: "Feeds all 65 children at the orphanage for a month.", ghs: 5000 },
       { id: "POWER", icon: "💡", title: "A month of electricity", text: "Keeps the lights on at the home for a month.", ghs: 700 },
       { id: "GAS", icon: "🔥", title: "A month of cooking gas", text: "Cooking gas for the children's meals for a month.", ghs: 500 }
     ]

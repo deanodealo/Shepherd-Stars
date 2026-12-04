@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="18" viewBox="0 0 96 18">
+  <!-- Kente-inspired woven tile: gold, green, red, black, with a royal-blue thread for the club -->
+  <rect width="96" height="18" fill="#F2B705"/>
+  <rect x="0" y="0" width="4" height="18" fill="#006B3F"/>
+  <rect x="6" y="0" width="2" height="18" fill="#006B3F"/>
+  <rect x="12" y="0" width="22" height="18" fill="#CE1126"/>
+  <rect x="15" y="3" width="4" height="4" fill="#111"/>
+  <rect x="21" y="7" width="4" height="4" fill="#111"/>
+  <rect x="27" y="11" width="4" height="4" fill="#111"/>
+  <rect x="15" y="11" width="4" height="4" fill="#F2B705"/>
+  <rect x="27" y="3" width="4" height="4" fill="#F2B705"/>
+  <rect x="38" y="0" width="2" height="18" fill="#111"/>
+  <rect x="42" y="0" width="6" height="18" fill="#1640A0"/>
+  <rect x="50" y="0" width="2" height="18" fill="#111"/>
+  <rect x="56" y="0" width="18" height="18" fill="#006B3F"/>
+  <rect x="59" y="0" width="2" height="18" fill="#F2B705"/>
+  <rect x="64" y="5" width="2" height="8" fill="#F2B705"/>
+  <rect x="69" y="0" width="2" height="18" fill="#F2B705"/>
+  <rect x="78" y="0" width="2" height="18" fill="#CE1126"/>
+  <rect x="82" y="0" width="6" height="18" fill="#111"/>
+  <rect x="84" y="2" width="2" height="14" fill="#F2B705"/>
+  <rect x="90" y="0" width="2" height="18" fill="#CE1126"/>
+</svg>
