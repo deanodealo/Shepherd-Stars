@@ -34,7 +34,7 @@ window.SITE = {
   // home: true if Shepherd Stars are the home side on the fixture list.
   matches: [
     { date: "2026-11-30", time: "3:00pm", opponent: "West City FC", home: false, venue: "Tuba Astro Turf Park", matchday: 5, us: 3, them: 0 },
-    { date: "2026-12-06", time: "2:00pm", opponent: "OP Heroes Sporting Academy", home: true, venue: "Unistar Academy Park", matchday: 6, us: null, them: null }
+    { date: "2026-12-06", time: "2:00pm", opponent: "OP Heroes Sporting Academy", home: true, venue: "Unistar Academy Park", matchday: 6, us: 0, them: 3 }
   ],
 
   registration: {
@@ -62,12 +62,13 @@ window.SITE = {
   wishlist: {
     team: [
       { id: "KIT", icon: "👕", img: "assets/img/team/first-team-grass.jpg", title: "A full team kit", text: "25 shirts with the club crest, names and numbers. Kits the whole squad out for the season.", ghs: 2500 },
-      { id: "BOOTS", icon: "👟", img: "assets/img/team/players-pair.jpg", title: "A pair of boots", text: "Proper boots for one player. Many train in worn-out or borrowed pairs.", ghs: 500 },
+      { id: "BOOTS", icon: "👟", img: "assets/img/team/players-pair.jpg", title: "A pair of boots", text: "Proper boots for one player. The squad of 25 needs a pair each, and many train in worn-out or borrowed pairs.", ghs: 500 },
+      { id: "SOCKS", icon: "🧦", title: "A pair of match socks", text: "Club socks for one player. The squad needs 25 pairs.", ghs: 15 },
       { id: "BALL", icon: "⚽", title: "A match ball", text: "Good-quality footballs for training and matches.", ghs: 250 },
       { id: "AWAY", icon: "🚌", title: "An away match", text: "Covers travel and costs for one away fixture in the Division Two league.", ghs: 700 },
       { id: "FEE", icon: "📋", title: "The season's affiliation fee", text: "The annual fee that keeps Shepherd Stars registered to play in the regional league.", ghs: 1000 },
       { id: "COACH", icon: "🧢", title: "A month's coaching", text: "Pays the head coach for one month.", ghs: 1000 },
-      { id: "REG", icon: "🧾", title: "Renew the club's registration", text: "The club's registration with the Registrar General has lapsed. This renews it.", ghs: 3500 }
+      { id: "REG", icon: "🧾", title: "Renew the club's registration", text: "The club's registration with the Registrar General has lapsed. Renewing it also lets the club open its own bank account.", ghs: 3500 }
     ],
     children: [
       { id: "FEES-KG", icon: "🎒", title: "A term at nursery or KG", text: "One term's school fees for a young child at Oak Tree Academy.", ghs: 400 },
