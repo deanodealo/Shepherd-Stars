@@ -26,7 +26,7 @@ window.SITE = {
     widgetHeight: 1003,
     leagueUrl: "https://www.sofascore.com/football/tournament/ghana/crfa-division-two-zone-5/21782#id:84671",
     // Shown above the table. Change when Sofascore adds the new season.
-    widgetNote: "Final table for the 2025/26 season. The 2026/27 table will appear here once Sofascore adds it."
+    widgetNote: "Final 2025/26 table (Zone 5). This season Shepherd Stars play in Zone 6, and the new table will appear here once Sofascore adds it."
   },
 
   registration: {
@@ -40,7 +40,7 @@ window.SITE = {
     branch: "Kasoa",
     accountName: "Good Shepherd Child Care",
     accountNumber: "0022030001531",
-    swift: "" // TODO: get the SWIFT/BIC code from Paul for UK and overseas transfers
+    swift: "INCEGHAC"
   },
 
   momo: {
@@ -57,7 +57,9 @@ window.SITE = {
       { id: "BOOTS", icon: "👟", img: "assets/img/team/players-pair.jpg", title: "A pair of boots", text: "Proper boots for one player. Many train in worn-out or borrowed pairs.", ghs: 500 },
       { id: "BALL", icon: "⚽", title: "A match ball", text: "Good-quality footballs for training and matches.", ghs: 250 },
       { id: "AWAY", icon: "🚌", title: "An away match", text: "Covers travel and costs for one away fixture in the Division Two league.", ghs: 700 },
-      { id: "FEE", icon: "📋", title: "The season's affiliation fee", text: "The annual fee that keeps Shepherd Stars registered to play in the regional league.", ghs: 1000 }
+      { id: "FEE", icon: "📋", title: "The season's affiliation fee", text: "The annual fee that keeps Shepherd Stars registered to play in the regional league.", ghs: 1000 },
+      { id: "COACH", icon: "🧢", title: "A month's coaching", text: "Pays the head coach for one month.", ghs: 1000 },
+      { id: "REG", icon: "🧾", title: "Renew the club's registration", text: "The club's registration with the Registrar General has lapsed. This renews it.", ghs: 3500 }
     ],
     children: [
       { id: "FEES-KG", icon: "🎒", title: "A term at nursery or KG", text: "One term's school fees for a young child at Oak Tree Academy.", ghs: 400 },
@@ -65,6 +67,7 @@ window.SITE = {
       { id: "FEES-JHS", icon: "📐", title: "A term at junior high", text: "One term's school fees for a JHS pupil.", ghs: 700 },
       { id: "BOOKS-PRI", icon: "📚", title: "Books for a primary pupil", text: "A full set of books for one primary school child.", ghs: 800 },
       { id: "BOOKS-JHS", icon: "📖", title: "Books for a JHS pupil", text: "A full set of books for one junior high pupil.", ghs: 1300 },
+      { id: "UNIFORM", icon: "👔", title: "A school uniform", text: "One Oak Tree Academy uniform for a child from the home.", ghs: 250 },
       { id: "FOOD", icon: "🍲", img: "assets/img/orphanage/whole-group-visit.jpg", title: "A month of food", text: "Feeds all 65 children at the orphanage for a month.", ghs: 5000 },
       { id: "POWER", icon: "💡", title: "A month of electricity", text: "Keeps the lights on at the home for a month.", ghs: 700 },
       { id: "GAS", icon: "🔥", title: "A month of cooking gas", text: "Cooking gas for the children's meals for a month.", ghs: 500 }
@@ -80,7 +83,7 @@ window.SITE = {
 
   // Longer-term needs from the orphanage's own list — shown as "ask us" items.
   otherNeeds: [
-    "Renovation of the dining hall and kitchen",
+    "A new dining hall block for Oak Tree Academy (builder's estimate GH₵372,500, about £24,000)",
     "Additional dormitories",
     "Beds and mattresses",
     "A school bus",
