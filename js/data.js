@@ -81,6 +81,243 @@ window.SITE = {
     { id: "CLINIC-SERVICES", title: "Electrics & plumbing", text: "Wiring, sockets, lighting, toilets, pipework and fittings.", ghs: 58782, raised: 0 }
   ],
 
+  // Equipment the finished clinic will need (list from Good Shepherd, Dec 2026). Costs to follow.
+  clinicEquipment: [
+    {
+      "title": "General consultation and examination",
+      "items": [
+        "Examination couch",
+        "Stethoscope",
+        "Sphygmomanometer (blood pressure apparatus)",
+        "Digital blood pressure monitor",
+        "Clinical thermometer",
+        "Pulse oximeter",
+        "Adult weighing scale",
+        "Baby weighing scale",
+        "Height measuring stand (stadiometer)",
+        "Measuring tape",
+        "Examination lamp",
+        "Pen torch",
+        "Otoscope",
+        "Ophthalmoscope",
+        "Reflex hammer",
+        "Tongue depressors",
+        "Examination gloves",
+        "Examination screens",
+        "Doctor's stool",
+        "Diagnostic set"
+      ]
+    },
+    {
+      "title": "Emergency and resuscitation",
+      "items": [
+        "Emergency trolley (crash cart)",
+        "Defibrillator (AED)",
+        "Oxygen cylinder",
+        "Oxygen regulator and flowmeter",
+        "Oxygen masks",
+        "Nasal cannulas",
+        "Ambu bag (adult)",
+        "Ambu bag (paediatric)",
+        "Suction machine",
+        "Nebulizer",
+        "Airway management kit",
+        "Laryngoscope",
+        "Endotracheal tubes",
+        "Oropharyngeal airways",
+        "Nasopharyngeal airways",
+        "IV stands",
+        "Emergency stretcher",
+        "Wheelchairs",
+        "Cervical collars",
+        "Glucometer"
+      ]
+    },
+    {
+      "title": "Laboratory",
+      "items": [
+        "Microscope",
+        "Centrifuge machine",
+        "Haematology analyser",
+        "Biochemistry analyser",
+        "Laboratory refrigerator",
+        "Micropipettes",
+        "Test tube racks",
+        "Test tubes",
+        "Specimen containers",
+        "Urine analyser",
+        "Haemoglobin testing equipment",
+        "Laboratory weighing balance",
+        "Water bath",
+        "Laboratory incubator",
+        "Autoclave",
+        "Laboratory timer",
+        "Slide warmer",
+        "Glass slides and cover slips",
+        "Urinalysis strips",
+        "Laboratory coats"
+      ]
+    },
+    {
+      "title": "Minor surgery and dressings",
+      "items": [
+        "Suturing set",
+        "Surgical scissors",
+        "Artery forceps",
+        "Dissecting forceps",
+        "Needle holders",
+        "Surgical blades",
+        "Scalpel handles",
+        "Dressing trolley",
+        "Dressing drums",
+        "Kidney dishes",
+        "Instrument trays",
+        "Sterilization drums",
+        "Autoclave",
+        "Sterile dressing packs",
+        "Surgical lights",
+        "Surgical gowns",
+        "Sterile gloves",
+        "Wound dressing materials",
+        "Suture materials"
+      ]
+    },
+    {
+      "title": "Maternal and child health",
+      "items": [
+        "Delivery bed",
+        "Foetal Doppler",
+        "Pinard stethoscope",
+        "Infant weighing scale",
+        "Infant measuring board",
+        "Maternity examination couch",
+        "Delivery instrument set",
+        "Baby resuscitation equipment",
+        "Vaccine refrigerator",
+        "Vaccine carriers",
+        "Baby cot",
+        "Breastfeeding chairs",
+        "Maternity examination light",
+        "Umbilical cord clamps",
+        "Mucus extractor"
+      ]
+    },
+    {
+      "title": "Infection prevention and control",
+      "items": [
+        "Autoclave",
+        "Sharps disposal containers",
+        "Colour-coded waste bins",
+        "Medical waste containers",
+        "Handwashing sinks",
+        "Hand sanitiser dispensers",
+        "Liquid soap dispensers",
+        "Disinfectant containers",
+        "Protective gowns",
+        "Surgical masks",
+        "Face shields",
+        "Protective goggles",
+        "Disposable gloves",
+        "Cleaning buckets",
+        "Mop and cleaning materials",
+        "Sterile storage cabinets"
+      ]
+    },
+    {
+      "title": "Furniture and general equipment",
+      "items": [
+        "Hospital beds",
+        "Bedside lockers",
+        "Patient mattresses",
+        "Bed sheets",
+        "Pillows",
+        "Waiting-room chairs",
+        "Nurses' station desk",
+        "Doctor's office desk",
+        "Filing cabinets",
+        "Examination stools",
+        "Patient privacy screens",
+        "Medicine cabinets",
+        "Medical instrument cabinets",
+        "Stainless steel trolleys",
+        "Patient stretchers",
+        "Wheelchairs",
+        "Bedside tables",
+        "Refrigerator",
+        "Air conditioners"
+      ]
+    },
+    {
+      "title": "Pharmacy",
+      "items": [
+        "Medicine shelves",
+        "Lockable medicine cabinets",
+        "Medicine refrigerator",
+        "Pharmacy refrigerator thermometer",
+        "Drug dispensing trays",
+        "Tablet counting trays",
+        "Measuring cylinders",
+        "Medicine measuring cups",
+        "Mortar and pestle",
+        "Digital weighing balance",
+        "Medicine storage containers",
+        "Prescription files",
+        "Drug dispensing labels"
+      ]
+    },
+    {
+      "title": "Medical consumables and supplies",
+      "items": [
+        "Needles",
+        "IV cannulas",
+        "IV giving sets",
+        "Normal saline",
+        "Sterile water",
+        "Cotton wool",
+        "Gauze",
+        "Crepe bandages",
+        "Adhesive plaster",
+        "Surgical tape",
+        "Alcohol swabs",
+        "Antiseptic solutions",
+        "Examination gloves",
+        "Surgical gloves",
+        "Face masks",
+        "Disposable aprons",
+        "Urinary catheters",
+        "Urine bags",
+        "Nasogastric tubes",
+        "Suction catheters",
+        "Blood collection tubes",
+        "Lancets",
+        "Pregnancy test kits",
+        "Malaria rapid diagnostic test kits",
+        "HIV screening test kits",
+        "Hepatitis screening test kits"
+      ]
+    },
+    {
+      "title": "IT and administration",
+      "items": [
+        "Desktop computers",
+        "Laptops",
+        "Printers",
+        "Photocopier",
+        "Internet router",
+        "Patient management software",
+        "Electronic medical records system",
+        "Telephone",
+        "Office desks",
+        "Office chairs",
+        "Filing cabinets",
+        "Patient registration books",
+        "Prescription pads",
+        "Patient folders",
+        "Receipt books"
+      ]
+    }
+  ],
+
   // Longer-term needs from the orphanage's own list — shown as "ask us" items.
   otherNeeds: [
     "A new dining hall block for Oak Tree Academy (builder's estimate GH₵372,500, about £24,000)",

@@ -169,6 +169,15 @@
     li.innerHTML = `<a href="give.html?for=${it.id}"><b>${gbp(it.ghs)}</b>${esc(li.dataset.label || it.title)}</a>`;
   });
 
+  // ---------- clinic equipment list ----------
+  document.querySelectorAll("[data-clinic-equipment]").forEach((el) => {
+    el.innerHTML = (S.clinicEquipment || []).map((c, i) => `
+      <details${i === 0 ? " open" : ""}>
+        <summary><span>${esc(c.title)}</span><small>${c.items.length} items</small></summary>
+        <ul>${c.items.map((it) => `<li>${esc(it)}</li>`).join("")}</ul>
+      </details>`).join("");
+  });
+
   // ---------- other needs ----------
   document.querySelectorAll("[data-other-needs]").forEach((el) => {
     el.innerHTML = S.otherNeeds.map((n) => `<li>${esc(n)}</li>`).join("");

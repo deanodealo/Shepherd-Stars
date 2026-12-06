@@ -371,3 +371,17 @@ section { padding: clamp(3.5rem, 8vw, 6rem) 0; }
 @media (prefers-reduced-motion: reduce) { .ms-img { transition: none; } }
 .milestones.is-live .ms-list li::before { z-index: 1; }
 .ms-frame { aspect-ratio: auto; height: min(600px, calc(100vh - 150px)); }
+
+/* Clinic equipment list */
+.equip { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 12px; align-items: start; }
+.equip details { background: var(--cream); border: 1px solid var(--line); border-radius: 12px; }
+.equip summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding: 1rem 1.2rem; font-family: var(--head); font-weight: 700; color: var(--blue-ink); }
+.equip summary::-webkit-details-marker { display: none; }
+.equip summary::after { content: "+"; font-size: 1.4rem; line-height: 1; color: var(--blue); }
+.equip details[open] summary::after { content: "–"; }
+.equip summary small { margin-left: auto; font-family: var(--body); font-weight: 500; color: var(--muted); font-size: .82rem; }
+.equip ul { columns: 2 160px; column-gap: 1.2rem; margin: 0; padding: 0 1.2rem 1.1rem 2.4rem; font-size: .93rem; color: var(--ink); }
+.equip li { margin-bottom: .3rem; break-inside: avoid; }
+.equip { grid-template-columns: 1fr; gap: 10px; }
+.equip summary small { white-space: nowrap; }
+.equip ul { columns: 3 200px; }
