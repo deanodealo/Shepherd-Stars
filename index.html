@@ -151,7 +151,10 @@
   // Pick a few popular items for the homepage before site.js renders.
   (function () {
     var w = window.SITE.wishlist;
-    var picks = [w.team[1], w.children[1], w.team[0], w.children[5]];
+    var all = w.team.concat(w.children);
+    var byId = function (id) { return all.filter(function (i) { return i.id === id; })[0]; };
+    // Pick by id so adding items to the lists never changes these
+    var picks = ["BOOTS", "FEES-PRI", "KIT", "FOOD"].map(byId).filter(Boolean);
     var el = document.getElementById("popular");
     el.setAttribute("data-wishlist", "popular");
     w.popular = picks;
