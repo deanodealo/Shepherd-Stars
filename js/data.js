@@ -29,6 +29,14 @@ window.SITE = {
     widgetNote: "Final 2025/26 table (Zone 5). This season Shepherd Stars play in Zone 6, and the new table will appear here once Sofascore adds it."
   },
 
+  // Shepherd Stars 2026/27 fixtures and results (CRFA Division Two, Zone 6).
+  // Add each match; fill in `us` and `them` once it's played.
+  // home: true if Shepherd Stars are the home side on the fixture list.
+  matches: [
+    { date: "2026-11-30", time: "3:00pm", opponent: "West City FC", home: false, venue: "Tuba Astro Turf Park", matchday: 5, us: 3, them: 0 },
+    { date: "2026-12-06", time: "2:00pm", opponent: "OP Heroes Sporting Academy", home: true, venue: "Unistar Academy Park", matchday: 6, us: null, them: null }
+  ],
+
   registration: {
     company: "CG034612016",
     dswLicence: "DSW/7349",

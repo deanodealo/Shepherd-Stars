@@ -178,6 +178,33 @@
       </details>`).join("");
   });
 
+  // ---------- latest result / next match ----------
+  document.querySelectorAll("[data-matches]").forEach((el) => {
+    const ms = (S.matches || []).slice().sort((a, b) => a.date.localeCompare(b.date));
+    const played = ms.filter((m) => m.us !== null && m.us !== undefined);
+    const upcoming = ms.filter((m) => m.us === null || m.us === undefined);
+    const last = played[played.length - 1];
+    const next = upcoming[0];
+    const day = (d) => new Date(d + "T12:00:00").toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" });
+    const sides = (m) => m.home ? ["Shepherd Stars", m.opponent] : [m.opponent, "Shepherd Stars"];
+    const card = (m, label) => {
+      const [h, a] = sides(m);
+      let mid = "v", res = "";
+      if (m.us !== null && m.us !== undefined) {
+        const [hs, as] = m.home ? [m.us, m.them] : [m.them, m.us];
+        mid = `${hs} – ${as}`;
+        res = m.us > m.them ? "Win" : m.us < m.them ? "Defeat" : "Draw";
+      }
+      return `<div class="match">
+        <p class="match-label">${label}${res ? ` <span class="match-res match-${res.toLowerCase()}">${res}</span>` : ""}</p>
+        <div class="match-teams"><span>${esc(h)}</span><b>${mid}</b><span>${esc(a)}</span></div>
+        <p class="match-meta">${day(m.date)}, ${esc(m.time)} · ${esc(m.venue)} · Matchday ${m.matchday}</p>
+      </div>`;
+    };
+    el.innerHTML = (last ? card(last, "Latest result") : "") + (next ? card(next, "Next match") : "");
+    if (!last && !next) el.hidden = true;
+  });
+
   // ---------- other needs ----------
   document.querySelectorAll("[data-other-needs]").forEach((el) => {
     el.innerHTML = S.otherNeeds.map((n) => `<li>${esc(n)}</li>`).join("");
